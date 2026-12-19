@@ -1,0 +1,5 @@
+{
+  "category": "locale-casing",
+  "difficulty": 3,
+  "summary": "The key uses str.lower(), which maps 'I' to 'i' instead of 'ı', and 'İ' to 'i' followed by U+0307 COMBINING DOT ABOVE. Words containing I or İ land in the wrong place. Map I -> ı and İ -> i before lower()."
+}

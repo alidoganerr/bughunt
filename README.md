@@ -2,7 +2,7 @@
 
 [![test](https://github.com/alidoganerr/bughunt/actions/workflows/test.yml/badge.svg)](https://github.com/alidoganerr/bughunt/actions/workflows/test.yml)
 
-36 small Python debugging exercises. Each has one bug of the kind that is easy to miss when reading code, plus a script that grades fixes and checks that the tasks themselves are sound.
+38 small Python debugging exercises. Each has one bug of the kind that is easy to miss when reading code, plus a script that grades fixes and checks that the tasks themselves are sound.
 
 Every task is a short module (8 to 40 lines) with one bug, a spec, the fixed version and a unittest file. Most of the tests pass on the buggy code. Only the standard library is used; Python 3.9+.
 
@@ -54,7 +54,7 @@ Default time limit is 10s (`--timeout`, max 120); on timeout the whole process g
 
 ## Tasks
 
-10 easy, 20 medium, 6 hard.
+10 easy, 21 medium, 7 hard.
 
 | ID | Task | Bug category | Difficulty |
 |----|------|--------------|------------|
@@ -94,6 +94,8 @@ Default time limit is 10s (`--timeout`, max 120); on timeout the whole process g
 | 34 | header-split-colon | string-split | 1 |
 | 35 | defaultdict-lookup | defaultdict-side-effect | 2 |
 | 36 | remove-prefix-lstrip | str-strip-misuse | 1 |
+| 37 | turkish-uppercase | locale-casing | 2 |
+| 38 | turkish-sort-key | locale-casing | 3 |
 
 Difficulty 1: you can see it if you read carefully. 3: you need to know some language or library detail, or it only shows up at the edges.
 
